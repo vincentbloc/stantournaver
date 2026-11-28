@@ -2078,5 +2078,25 @@
    "h": 816,
    "kw": "kyrgyzstan-visa-tips"
   }
+ ],
+ "uzbekistan-december-weather": [
+  {
+   "file": "uzbekistan-december-weather-uzbekistan-december-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-december-weather-facts"
+  },
+  {
+   "file": "uzbekistan-december-weather-uzbekistan-december-weather-rank.jpg",
+   "w": 1200,
+   "h": 770,
+   "kw": "uzbekistan-december-weather-rank"
+  },
+  {
+   "file": "uzbekistan-december-weather-uzbekistan-december-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzbekistan-december-weather-tips"
+  }
  ]
 }
