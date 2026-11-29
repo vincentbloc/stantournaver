@@ -2098,5 +2098,25 @@
    "h": 816,
    "kw": "uzbekistan-december-weather-tips"
   }
+ ],
+ "almaty-december-weather": [
+  {
+   "file": "almaty-december-weather-almaty-december-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "almaty-december-weather-facts"
+  },
+  {
+   "file": "almaty-december-weather-almaty-december-weather-timebar.jpg",
+   "w": 1200,
+   "h": 782,
+   "kw": "almaty-december-weather-timebar"
+  },
+  {
+   "file": "almaty-december-weather-almaty-december-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "almaty-december-weather-tips"
+  }
  ]
 }

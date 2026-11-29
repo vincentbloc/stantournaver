@@ -1658,7 +1658,8 @@
    "카자흐스탄 12월 날씨"
   ],
   "scene": "snow_mountain",
-  "status": "todo"
+  "status": "done",
+  "post": "almaty-december-weather"
  },
  {
   "id": 114,
