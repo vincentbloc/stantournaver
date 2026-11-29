@@ -2118,5 +2118,25 @@
    "h": 816,
    "kw": "almaty-december-weather-tips"
   }
+ ],
+ "uzbekistan-3n4d-course": [
+  {
+   "file": "uzbekistan-3n4d-course-uz3n4d-facts.jpg",
+   "w": 1200,
+   "h": 814,
+   "kw": "uz3n4d-facts"
+  },
+  {
+   "file": "uzbekistan-3n4d-course-uz3n4d-route.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "uz3n4d-route"
+  },
+  {
+   "file": "uzbekistan-3n4d-course-uz3n4d-tips.jpg",
+   "w": 1200,
+   "h": 905,
+   "kw": "uz3n4d-tips"
+  }
  ]
 }
