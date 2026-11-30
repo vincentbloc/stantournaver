@@ -2164,5 +2164,31 @@
    "h": 816,
    "kw": "kg7n8d-tips"
   }
+ ],
+ "uzbekistan-medicine-customs": [
+  {
+   "file": "uzbekistan-medicine-customs-uzmed-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzmed-facts"
+  },
+  {
+   "file": "uzbekistan-medicine-customs-uzmed-rank.jpg",
+   "w": 1200,
+   "h": 902,
+   "kw": "uzmed-rank"
+  },
+  {
+   "file": "uzbekistan-medicine-customs-uzmed-check.jpg",
+   "w": 1200,
+   "h": 712,
+   "kw": "uzmed-check"
+  },
+  {
+   "file": "uzbekistan-medicine-customs-uzmed-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzmed-tips"
+  }
  ]
 }
