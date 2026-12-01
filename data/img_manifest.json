@@ -2190,5 +2190,25 @@
    "h": 816,
    "kw": "uzmed-tips"
   }
+ ],
+ "uzbekistan-7n8d-course": [
+  {
+   "file": "uzbekistan-7n8d-course-uz7n8d-facts.jpg",
+   "w": 1200,
+   "h": 814,
+   "kw": "uz7n8d-facts"
+  },
+  {
+   "file": "uzbekistan-7n8d-course-uz7n8d-timebar.jpg",
+   "w": 1200,
+   "h": 1118,
+   "kw": "uz7n8d-timebar"
+  },
+  {
+   "file": "uzbekistan-7n8d-course-uz7n8d-tips.jpg",
+   "w": 1200,
+   "h": 860,
+   "kw": "uz7n8d-tips"
+  }
  ]
 }
