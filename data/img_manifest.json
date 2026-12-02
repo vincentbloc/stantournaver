@@ -2210,5 +2210,25 @@
    "h": 860,
    "kw": "uz7n8d-tips"
   }
+ ],
+ "samarkand-day-trip": [
+  {
+   "file": "samarkand-day-trip-samarkand-day-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "samarkand-day-facts"
+  },
+  {
+   "file": "samarkand-day-trip-samarkand-day-route.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "samarkand-day-route"
+  },
+  {
+   "file": "samarkand-day-trip-samarkand-day-tips.jpg",
+   "w": 1200,
+   "h": 860,
+   "kw": "samarkand-day-tips"
+  }
  ]
 }
