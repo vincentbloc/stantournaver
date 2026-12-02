@@ -2230,5 +2230,25 @@
    "h": 860,
    "kw": "samarkand-day-tips"
   }
+ ],
+ "uzbekistan-safety": [
+  {
+   "file": "uzbekistan-safety-uzbekistan-safety-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-safety-facts"
+  },
+  {
+   "file": "uzbekistan-safety-uzbekistan-safety-taxi.jpg",
+   "w": 1200,
+   "h": 749,
+   "kw": "uzbekistan-safety-taxi"
+  },
+  {
+   "file": "uzbekistan-safety-uzbekistan-safety-tips.jpg",
+   "w": 1200,
+   "h": 860,
+   "kw": "uzbekistan-safety-tips"
+  }
  ]
 }
