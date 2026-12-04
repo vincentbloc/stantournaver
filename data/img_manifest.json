@@ -2296,5 +2296,31 @@
    "h": 816,
    "kw": "uzbekistan-new-year-trip-tips"
   }
+ ],
+ "almaty-one-month": [
+  {
+   "file": "almaty-one-month-almaty-one-month-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "almaty-one-month-facts"
+  },
+  {
+   "file": "almaty-one-month-almaty-one-month-rank.jpg",
+   "w": 1200,
+   "h": 902,
+   "kw": "almaty-one-month-rank"
+  },
+  {
+   "file": "almaty-one-month-almaty-one-month-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "almaty-one-month-steps"
+  },
+  {
+   "file": "almaty-one-month-almaty-one-month-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "almaty-one-month-tips"
+  }
  ]
 }
