@@ -2342,5 +2342,25 @@
    "h": 816,
    "kw": "uzbekistan-language-tips"
   }
+ ],
+ "central-asia-seollal-trip": [
+  {
+   "file": "central-asia-seollal-trip-central-asia-seollal-trip-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "central-asia-seollal-trip-facts"
+  },
+  {
+   "file": "central-asia-seollal-trip-central-asia-seollal-trip-check.jpg",
+   "w": 1200,
+   "h": 712,
+   "kw": "central-asia-seollal-trip-check"
+  },
+  {
+   "file": "central-asia-seollal-trip-central-asia-seollal-trip-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "central-asia-seollal-trip-tips"
+  }
  ]
 }
