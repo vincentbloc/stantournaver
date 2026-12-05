@@ -2322,5 +2322,25 @@
    "h": 816,
    "kw": "almaty-one-month-tips"
   }
+ ],
+ "uzbekistan-language": [
+  {
+   "file": "uzbekistan-language-uzbekistan-language-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-language-facts"
+  },
+  {
+   "file": "uzbekistan-language-uzbekistan-language-compare.jpg",
+   "w": 1200,
+   "h": 749,
+   "kw": "uzbekistan-language-compare"
+  },
+  {
+   "file": "uzbekistan-language-uzbekistan-language-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzbekistan-language-tips"
+  }
  ]
 }
