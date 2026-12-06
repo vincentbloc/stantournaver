@@ -2382,5 +2382,25 @@
    "h": 816,
    "kw": "uzbekistan-january-weather-tips"
   }
+ ],
+ "almaty-january-weather": [
+  {
+   "file": "almaty-january-weather-almaty-january-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "almaty-january-weather-facts"
+  },
+  {
+   "file": "almaty-january-weather-almaty-january-weather-rank.jpg",
+   "w": 1200,
+   "h": 770,
+   "kw": "almaty-january-weather-rank"
+  },
+  {
+   "file": "almaty-january-weather-almaty-january-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "almaty-january-weather-tips"
+  }
  ]
 }
