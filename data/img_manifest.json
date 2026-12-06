@@ -2362,5 +2362,25 @@
    "h": 816,
    "kw": "central-asia-seollal-trip-tips"
   }
+ ],
+ "uzbekistan-january-weather": [
+  {
+   "file": "uzbekistan-january-weather-uzbekistan-january-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-january-weather-facts"
+  },
+  {
+   "file": "uzbekistan-january-weather-uzbekistan-january-weather-timebar.jpg",
+   "w": 1200,
+   "h": 894,
+   "kw": "uzbekistan-january-weather-timebar"
+  },
+  {
+   "file": "uzbekistan-january-weather-uzbekistan-january-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzbekistan-january-weather-tips"
+  }
  ]
 }
