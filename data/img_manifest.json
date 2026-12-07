@@ -2428,5 +2428,25 @@
    "h": 816,
    "kw": "urgut-bazaar-tips"
   }
+ ],
+ "central-asia-altitude": [
+  {
+   "file": "central-asia-altitude-central-asia-altitude-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "central-asia-altitude-facts"
+  },
+  {
+   "file": "central-asia-altitude-central-asia-altitude-check.jpg",
+   "w": 1200,
+   "h": 712,
+   "kw": "central-asia-altitude-check"
+  },
+  {
+   "file": "central-asia-altitude-central-asia-altitude-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "central-asia-altitude-tips"
+  }
  ]
 }

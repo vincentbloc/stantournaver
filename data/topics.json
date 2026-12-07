@@ -1913,7 +1913,7 @@
    "우즈베키스탄 도자기"
   ],
   "scene": "bazaar",
-  "status": "todo"
+  "status": "skip"
  },
  {
   "id": 98,
@@ -1929,7 +1929,8 @@
    "키르기스스탄 고산병"
   ],
   "scene": "highland_road",
-  "status": "todo"
+  "status": "done",
+  "post": "central-asia-altitude"
  },
  {
   "id": 99,
