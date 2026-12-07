@@ -2402,5 +2402,31 @@
    "h": 816,
    "kw": "almaty-january-weather-tips"
   }
+ ],
+ "urgut-bazaar": [
+  {
+   "file": "urgut-bazaar-urgut-bazaar-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "urgut-bazaar-facts"
+  },
+  {
+   "file": "urgut-bazaar-urgut-bazaar-compare.jpg",
+   "w": 1200,
+   "h": 749,
+   "kw": "urgut-bazaar-compare"
+  },
+  {
+   "file": "urgut-bazaar-urgut-bazaar-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "urgut-bazaar-steps"
+  },
+  {
+   "file": "urgut-bazaar-urgut-bazaar-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "urgut-bazaar-tips"
+  }
  ]
 }
