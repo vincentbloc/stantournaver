@@ -2448,5 +2448,31 @@
    "h": 816,
    "kw": "central-asia-altitude-tips"
   }
+ ],
+ "karakol-ski": [
+  {
+   "file": "karakol-ski-karakol-ski-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "karakol-ski-facts"
+  },
+  {
+   "file": "karakol-ski-karakol-ski-timebar.jpg",
+   "w": 1200,
+   "h": 1006,
+   "kw": "karakol-ski-timebar"
+  },
+  {
+   "file": "karakol-ski-karakol-ski-months.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "karakol-ski-months"
+  },
+  {
+   "file": "karakol-ski-karakol-ski-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "karakol-ski-tips"
+  }
  ]
 }
