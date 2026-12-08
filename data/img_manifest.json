@@ -2474,5 +2474,25 @@
    "h": 816,
    "kw": "karakol-ski-tips"
   }
+ ],
+ "bukhara-ark": [
+  {
+   "file": "bukhara-ark-bukhara-ark-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "bukhara-ark-facts"
+  },
+  {
+   "file": "bukhara-ark-bukhara-ark-rank.jpg",
+   "w": 1200,
+   "h": 902,
+   "kw": "bukhara-ark-rank"
+  },
+  {
+   "file": "bukhara-ark-bukhara-ark-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "bukhara-ark-tips"
+  }
  ]
 }
