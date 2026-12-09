@@ -1980,6 +1980,167 @@
    "사마르칸트 가볼만한곳"
   ],
   "scene": "dome_city",
+  "status": "done",
+  "post": "samarkand-eternal-city"
+ },
+ {
+  "id": 127,
+  "topic": "우즈베키스탄 2월 날씨와 옷차림: 도시별 기온·눈 오는 날과 설 연휴 일정",
+  "slug": "uzbekistan-february-weather",
+  "city": "우즈베키스탄",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "우즈베키스탄 2월 날씨",
+   "우즈베키스탄 2월 옷차림",
+   "타슈켄트 2월 날씨",
+   "사마르칸트 2월 날씨"
+  ],
+  "scene": "snow_mountain",
+  "status": "todo"
+ },
+ {
+  "id": 128,
+  "topic": "알마티 2월 날씨와 옷차림: 늦겨울 기온·스키 시즌 막바지·근교 투어 가능 여부",
+  "slug": "almaty-february-weather",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "알마티 2월 날씨",
+   "알마티 2월 옷차림",
+   "카자흐스탄 2월 날씨",
+   "침불락 2월"
+  ],
+  "scene": "snow_mountain",
+  "status": "todo"
+ },
+ {
+  "id": 129,
+  "topic": "타슈켄트 맛집: 플롭 말고도 먹어야 할 음식과 동네별 식당 고르는 법",
+  "slug": "tashkent-food",
+  "city": "타슈켄트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "타슈켄트 맛집",
+   "타슈켄트 음식",
+   "타슈켄트 식당",
+   "우즈베키스탄 맛집"
+  ],
+  "scene": "bazaar",
+  "status": "todo"
+ },
+ {
+  "id": 130,
+  "topic": "사마르칸트 숙소 추천 기준: 레기스탄 도보권·기차역 근처·실크로드 단지 비교",
+  "slug": "samarkand-hotels",
+  "city": "사마르칸트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "사마르칸트 숙소",
+   "사마르칸트 호텔",
+   "사마르칸트 게스트하우스",
+   "레기스탄 근처 숙소"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 131,
+  "topic": "타슈켄트 1박2일 코스: 도착일·출국일에 맞춘 짧은 시내 동선",
+  "slug": "tashkent-1n2d-course",
+  "city": "타슈켄트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "타슈켄트 1박2일",
+   "타슈켄트 여행 코스",
+   "타슈켄트 가볼만한곳",
+   "타슈켄트 일정"
+  ],
+  "scene": "city_night",
+  "status": "todo"
+ },
+ {
+  "id": 132,
+  "topic": "부하라 1박2일 코스: 도착 시간별 동선과 하루만 머물 때 꼭 볼 곳",
+  "slug": "bukhara-1n2d-course",
+  "city": "부하라",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "부하라 1박2일",
+   "부하라 여행 코스",
+   "부하라 가볼만한곳",
+   "부하라 일정"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 133,
+  "topic": "비슈케크 맛집과 키르기스 음식: 라그만·베시바르막 먹을 곳과 식당 고르는 법",
+  "slug": "bishkek-food",
+  "city": "비슈케크",
+  "region": "kg",
+  "cat": "city",
+  "keywords": [
+   "비슈케크 맛집",
+   "키르기스스탄 음식",
+   "비슈케크 식당",
+   "베시바르막"
+  ],
+  "scene": "bazaar",
+  "status": "todo"
+ },
+ {
+  "id": 134,
+  "topic": "키르기스스탄 4박5일 코스: 비슈케크·이식쿨·카라콜 짧은 일정 짜는 법",
+  "slug": "kyrgyzstan-4n5d-course",
+  "city": "키르기스스탄",
+  "region": "kg",
+  "cat": "city",
+  "keywords": [
+   "키르기스스탄 여행 코스",
+   "키르기스스탄 4박5일",
+   "이식쿨 여행",
+   "비슈케크 여행"
+  ],
+  "scene": "mountain_lake",
+  "status": "todo"
+ },
+ {
+  "id": 135,
+  "topic": "카자흐스탄 치안과 주의사항: 알마티·아스타나 밤거리·택시·사기 유형",
+  "slug": "kazakhstan-safety",
+  "city": "카자흐스탄",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "카자흐스탄 치안",
+   "알마티 치안",
+   "카자흐스탄 여행 주의사항",
+   "아스타나 치안"
+  ],
+  "scene": "city_night",
+  "status": "todo"
+ },
+ {
+  "id": 136,
+  "topic": "카자흐스탄 7박8일 코스: 알마티·아스타나·투르키스탄 이동과 일정 짜는 법",
+  "slug": "kazakhstan-7n8d-course",
+  "city": "카자흐스탄",
+  "region": "kz",
+  "cat": "city",
+  "keywords": [
+   "카자흐스탄 여행 코스",
+   "카자흐스탄 7박8일",
+   "카자흐스탄 자유여행",
+   "알마티 아스타나"
+  ],
+  "scene": "yurt_steppe",
   "status": "todo"
  },
  {

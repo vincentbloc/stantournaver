@@ -2494,5 +2494,31 @@
    "h": 816,
    "kw": "bukhara-ark-tips"
   }
+ ],
+ "samarkand-eternal-city": [
+  {
+   "file": "samarkand-eternal-city-samarkand-eternal-city-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "samarkand-eternal-city-facts"
+  },
+  {
+   "file": "samarkand-eternal-city-samarkand-eternal-city-compare.jpg",
+   "w": 1200,
+   "h": 749,
+   "kw": "samarkand-eternal-city-compare"
+  },
+  {
+   "file": "samarkand-eternal-city-samarkand-eternal-city-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "samarkand-eternal-city-steps"
+  },
+  {
+   "file": "samarkand-eternal-city-samarkand-eternal-city-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "samarkand-eternal-city-tips"
+  }
  ]
 }
