@@ -2540,5 +2540,25 @@
    "h": 816,
    "kw": "uzbekistan-february-weather-tips"
   }
+ ],
+ "almaty-february-weather": [
+  {
+   "file": "almaty-february-weather-almaty-february-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "almaty-february-weather-facts"
+  },
+  {
+   "file": "almaty-february-weather-almaty-february-weather-timebar.jpg",
+   "w": 1200,
+   "h": 670,
+   "kw": "almaty-february-weather-timebar"
+  },
+  {
+   "file": "almaty-february-weather-almaty-february-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "almaty-february-weather-tips"
+  }
  ]
 }
