@@ -2560,5 +2560,31 @@
    "h": 816,
    "kw": "almaty-february-weather-tips"
   }
+ ],
+ "tashkent-food": [
+  {
+   "file": "tashkent-food-tashkent-food-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "tashkent-food-facts"
+  },
+  {
+   "file": "tashkent-food-tashkent-food-rank.jpg",
+   "w": 1200,
+   "h": 1034,
+   "kw": "tashkent-food-rank"
+  },
+  {
+   "file": "tashkent-food-tashkent-food-compare.jpg",
+   "w": 1200,
+   "h": 700,
+   "kw": "tashkent-food-compare"
+  },
+  {
+   "file": "tashkent-food-tashkent-food-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "tashkent-food-tips"
+  }
  ]
 }
