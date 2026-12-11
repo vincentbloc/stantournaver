@@ -2586,5 +2586,25 @@
    "h": 816,
    "kw": "tashkent-food-tips"
   }
+ ],
+ "samarkand-hotels": [
+  {
+   "file": "samarkand-hotels-samarkand-hotels-facts.jpg",
+   "w": 1200,
+   "h": 814,
+   "kw": "samarkand-hotels-facts"
+  },
+  {
+   "file": "samarkand-hotels-samarkand-hotels-arrival.jpg",
+   "w": 1200,
+   "h": 1077,
+   "kw": "samarkand-hotels-arrival"
+  },
+  {
+   "file": "samarkand-hotels-samarkand-hotels-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "samarkand-hotels-tips"
+  }
  ]
 }

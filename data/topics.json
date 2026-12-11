@@ -2048,7 +2048,8 @@
    "레기스탄 근처 숙소"
   ],
   "scene": "dome_city",
-  "status": "todo"
+  "status": "done",
+  "post": "samarkand-hotels"
  },
  {
   "id": 131,
