@@ -2626,5 +2626,25 @@
    "h": 905,
    "kw": "tashkent-1n2d-course-tips"
   }
+ ],
+ "bukhara-1n2d-course": [
+  {
+   "file": "bukhara-1n2d-course-bukhara-1n2d-course-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "bukhara-1n2d-course-facts"
+  },
+  {
+   "file": "bukhara-1n2d-course-bukhara-1n2d-course-timebar.jpg",
+   "w": 1200,
+   "h": 894,
+   "kw": "bukhara-1n2d-course-timebar"
+  },
+  {
+   "file": "bukhara-1n2d-course-bukhara-1n2d-course-tips.jpg",
+   "w": 1200,
+   "h": 860,
+   "kw": "bukhara-1n2d-course-tips"
+  }
  ]
 }
