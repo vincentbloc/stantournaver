@@ -2646,5 +2646,25 @@
    "h": 860,
    "kw": "bukhara-1n2d-course-tips"
   }
+ ],
+ "bishkek-food": [
+  {
+   "file": "bishkek-food-bishkek-food-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "bishkek-food-facts"
+  },
+  {
+   "file": "bishkek-food-bishkek-food-compare.jpg",
+   "w": 1200,
+   "h": 664,
+   "kw": "bishkek-food-compare"
+  },
+  {
+   "file": "bishkek-food-bishkek-food-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "bishkek-food-tips"
+  }
  ]
 }
