@@ -2666,5 +2666,31 @@
    "h": 816,
    "kw": "bishkek-food-tips"
   }
+ ],
+ "kyrgyzstan-4n5d-course": [
+  {
+   "file": "kyrgyzstan-4n5d-course-kg4n5d-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "kg4n5d-facts"
+  },
+  {
+   "file": "kyrgyzstan-4n5d-course-kg4n5d-months.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "kg4n5d-months"
+  },
+  {
+   "file": "kyrgyzstan-4n5d-course-kg4n5d-booking.jpg",
+   "w": 1200,
+   "h": 1077,
+   "kw": "kg4n5d-booking"
+  },
+  {
+   "file": "kyrgyzstan-4n5d-course-kg4n5d-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "kg4n5d-tips"
+  }
  ]
 }
