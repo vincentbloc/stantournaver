@@ -2150,6 +2150,167 @@
    "알마티 아스타나"
   ],
   "scene": "yurt_steppe",
+  "status": "done",
+  "post": "kazakhstan-7n8d-course"
+ },
+ {
+  "id": 137,
+  "topic": "우즈베키스탄 3월 날씨와 옷차림: 타슈켄트·사마르칸트 기온과 나브루즈 시기 여행 팁",
+  "slug": "uzbekistan-march-weather",
+  "city": "우즈베키스탄",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "우즈베키스탄 3월 날씨",
+   "우즈베키스탄 3월 옷차림",
+   "타슈켄트 3월 날씨",
+   "사마르칸트 3월"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 138,
+  "topic": "알마티 3월 날씨와 옷차림: 봄 기온·눈 여부와 침불락·근교 호수 가능 여부",
+  "slug": "almaty-march-weather",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "알마티 3월 날씨",
+   "알마티 3월 옷차림",
+   "카자흐스탄 3월 날씨",
+   "알마티 봄 여행"
+  ],
+  "scene": "snow_mountain",
+  "status": "todo"
+ },
+ {
+  "id": 139,
+  "topic": "사마르칸트 2박3일 코스: 레기스탄·샤히진다·근교까지 하루씩 짜는 일정",
+  "slug": "samarkand-2n3d-course",
+  "city": "사마르칸트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "사마르칸트 2박3일",
+   "사마르칸트 여행 코스",
+   "사마르칸트 일정",
+   "우즈베키스탄 자유여행"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 140,
+  "topic": "히바 1박2일 코스: 이찬칼라 동선과 우르겐치 공항·기차역 오가는 법",
+  "slug": "khiva-1n2d-course",
+  "city": "히바",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "히바 1박2일",
+   "히바 여행 코스",
+   "이찬칼라",
+   "히바 가는 법"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 141,
+  "topic": "키르기스스탄 치안과 주의사항: 비슈케크 택시·밤거리·산악 지역 안전 수칙",
+  "slug": "kyrgyzstan-safety",
+  "city": "키르기스스탄",
+  "region": "kg",
+  "cat": "prep",
+  "keywords": [
+   "키르기스스탄 치안",
+   "비슈케크 치안",
+   "키르기스스탄 여행 주의사항",
+   "키르기스스탄 자유여행"
+  ],
+  "scene": "city_night",
+  "status": "todo"
+ },
+ {
+  "id": 142,
+  "topic": "비슈케크 숙소 추천 지역: 시내 중심·오시 바자르 주변·공항 가까운 곳 고르는 법",
+  "slug": "bishkek-hotels",
+  "city": "비슈케크",
+  "region": "kg",
+  "cat": "city",
+  "keywords": [
+   "비슈케크 숙소",
+   "비슈케크 호텔",
+   "키르기스스탄 숙소",
+   "비슈케크 게스트하우스"
+  ],
+  "scene": "city_night",
+  "status": "todo"
+ },
+ {
+  "id": 143,
+  "topic": "아스타나 숙소 추천 지역: 좌안 신도심·우안 구시가·기차역 주변 비교",
+  "slug": "astana-hotels",
+  "city": "아스타나",
+  "region": "kz",
+  "cat": "city",
+  "keywords": [
+   "아스타나 숙소",
+   "아스타나 호텔",
+   "카자흐스탄 숙소",
+   "아스타나 숙소 위치"
+  ],
+  "scene": "city_night",
+  "status": "todo"
+ },
+ {
+  "id": 144,
+  "topic": "이식쿨 숙소: 촐폰아타·카라콜·남쪽 호숫가 지역별 고르는 법과 시즌",
+  "slug": "issyk-kul-hotels",
+  "city": "이식쿨",
+  "region": "kg",
+  "cat": "nature",
+  "keywords": [
+   "이식쿨 숙소",
+   "촐폰아타 숙소",
+   "카라콜 숙소",
+   "이식쿨 리조트"
+  ],
+  "scene": "mountain_lake",
+  "status": "todo"
+ },
+ {
+  "id": 145,
+  "topic": "타슈켄트 한달살기: 동네 고르기·월세·유심·생활비 현실 정리",
+  "slug": "tashkent-one-month",
+  "city": "타슈켄트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "타슈켄트 한달살기",
+   "우즈베키스탄 한달살기",
+   "타슈켄트 장기 숙소",
+   "타슈켄트 생활비"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 146,
+  "topic": "아스타나 2박3일 코스: 직항으로 가는 짧은 수도 여행 일정과 겨울 실내 동선",
+  "slug": "astana-2n3d-course",
+  "city": "아스타나",
+  "region": "kz",
+  "cat": "city",
+  "keywords": [
+   "아스타나 2박3일",
+   "아스타나 여행 코스",
+   "아스타나 자유여행",
+   "아스타나 직항"
+  ],
+  "scene": "city_night",
   "status": "todo"
  },
  {
