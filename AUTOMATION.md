@@ -1,7 +1,7 @@
 # 자동 글쓰기 작업 지침 (예약 작업이 매번 이 파일을 먼저 읽는다)
 
 사이트: https://stantournaver.com — 중앙아시아 여행 정보로 네이버 카페 https://cafe.naver.com/snowiii 가입을 유도하는 사이트.
-GitHub Actions(`.github/workflows/auto-post.yml`)가 매일 2번(오전·오후) 이 지침으로 Claude를 실행해 **정성 들인 글 1편**을 쓴다. `main` 브랜치에 푸시되면 Cloudflare가 `site/` 폴더를 자동 배포한다.
+GitHub Actions(`.github/workflows/auto-post.yml`)가 매일 2번 이 지침으로 Claude를 실행한다. 오전은 **새 글 1편**(new), 오후는 **약한 글 1편 보강**(refresh, 보강할 글이 없으면 새 글)이다. 실행 모드는 프롬프트에 적혀 온다. `main` 브랜치에 푸시되면 Cloudflare가 `site/` 폴더를 자동 배포한다.
 메인(`site/index.html`)은 손으로 만든 랜딩페이지이고, 빌드가 그 안의 `<!-- latest-start -->` 블록에 최신 글 목록만 자동 삽입한다. 글 목록 게시판은 `/travel/`이다.
 
 ## 한 번 실행할 때 할 일 (글 N편, 기본 1편)
@@ -24,6 +24,19 @@ GitHub Actions(`.github/workflows/auto-post.yml`)가 매일 2번(오전·오후)
 
 검사를 통과하지 못했고 고칠 수 없으면, 새로 만든 글 파일을 지우고(사이트가 깨지지 않게) 무엇이 문제였는지 보고한다.
 오늘 날짜는 `date +%F`(한국 시간)로 확인한다.
+
+## 약한 글 보강 (실행 모드가 refresh일 때)
+
+주소(slug)는 절대 바꾸지 않는다.
+
+1. 보강할 글 고르기: `data/search/gsc.json`(매주 월요일 자동 갱신되는 구글 검색 자료)의 `refresh_candidates`(노출 많고 클릭 적거나 5~20위인 글) 맨 위, 없으면 `pages_without_impressions` 중 본문이 가장 짧은 `/travel/` 글. 최근 30일 안에 보강한 글(`updated`가 30일 이내)은 건너뛴다. 파일이 없거나 고를 글이 없으면 새 글 모드로 바꿔 진행한다.
+2. 그 글과 같은 나라의 다른 글·총정리를 먼저 읽는다. 더 자세한 글이 있는 내용은 요약 + 내부 링크로 넘긴다(우리 글끼리 같은 검색어로 경쟁하지 않게).
+3. 새 글과 똑같이 WebSearch로 6번 이상 조사해 본문을 다시 쓰거나 크게 보강한다. 아래 '글 쓰는 규칙'·'품질 기준'을 모두 지킨다. 검색 자료에서 그 글로 들어오는 검색어가 보이면 제목(`x.stitle`)·첫 문단·소제목에 자연스럽게 반영한다.
+4. 그대로 둘 것: `slug`, 파일명, `date`, `order`. 바꿀 것: `updated`를 오늘 날짜로, `sources` 갱신.
+5. 빌드 전에 옛 인포그래픽을 지운다: `python3 -c "import glob,os;[os.remove(f) for f in glob.glob('site/assets/img/<slug>-*.jpg')]"`. 썸네일 문구를 바꿨다면 `site/assets/thumb/<slug>.jpg`도 지운다.
+6. 빌드·검사 오류 0개, 이미지 확인 후 보강한 글 제목·주소와 전/후 글자 수를 짧게 보고한다.
+
+새 주제를 고를 때도 `data/search/gsc.json`이 있으면 `topic_gaps`(노출은 있는데 우리 글이 10위 밖인 검색어)를 먼저 본다. 그 검색어를 다루는 글이 이미 있으면 다음 보강 때 그 글을 고르고, 없으면 그 검색어를 제목 앞에 둔 주제를 `todo` 맨 앞에 넣는다.
 
 ## 글감 고르는 기준 (방문자 통계로 확인한 것)
 

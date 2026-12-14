@@ -9,6 +9,9 @@ on:
       count:
         description: "이번에 쓸 글 수"
         default: "1"
+      mode:
+        description: "new = 새 글, refresh = 약한 글 보강"
+        default: "new"
 
 concurrency:
   group: auto-post
@@ -51,7 +54,8 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: |
-            저장소 루트의 AUTOMATION.md를 먼저 끝까지 읽고, 그 지침을 정확히 따라 새 글 ${{ github.event.inputs.count || '1' }}편을 작성하세요. 양보다 질이 중요합니다. 지침의 '품질 기준'과 '셀프 검토'를 빠짐없이 지키세요.
+            실행 모드: ${{ github.event.inputs.mode || (github.event.schedule == '23 7 * * *' && 'refresh' || 'new') }}
+            저장소 루트의 AUTOMATION.md를 먼저 끝까지 읽고, 그 지침을 정확히 따르세요. 실행 모드가 new면 새 글 ${{ github.event.inputs.count || '1' }}편을 작성하고, refresh면 '약한 글 보강' 절차대로 글 1편을 보강하세요(보강할 글이 없으면 새 글). 양보다 질이 중요합니다. 지침의 '품질 기준'과 '셀프 검토'를 빠짐없이 지키세요.
             오늘 날짜는 `date +%F` 결과(한국 시간)를 사용하세요.
             빌드(python3 src/build_site.py)와 검사(python3 src/validate.py)에서 오류가 0개가 될 때까지 고치세요.
             git commit/push는 하지 마세요. 워크플로가 검사 후 자동으로 올립니다.
@@ -70,7 +74,8 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: |
-            저장소 루트의 AUTOMATION.md를 먼저 끝까지 읽고, 그 지침을 정확히 따라 새 글 ${{ github.event.inputs.count || '1' }}편을 작성하세요. 양보다 질이 중요합니다. 지침의 '품질 기준'과 '셀프 검토'를 빠짐없이 지키세요.
+            실행 모드: ${{ github.event.inputs.mode || (github.event.schedule == '23 7 * * *' && 'refresh' || 'new') }}
+            저장소 루트의 AUTOMATION.md를 먼저 끝까지 읽고, 그 지침을 정확히 따르세요. 실행 모드가 new면 새 글 ${{ github.event.inputs.count || '1' }}편을 작성하고, refresh면 '약한 글 보강' 절차대로 글 1편을 보강하세요(보강할 글이 없으면 새 글). 양보다 질이 중요합니다. 지침의 '품질 기준'과 '셀프 검토'를 빠짐없이 지키세요.
             오늘 날짜는 `date +%F` 결과(한국 시간)를 사용하세요.
             빌드(python3 src/build_site.py)와 검사(python3 src/validate.py)에서 오류가 0개가 될 때까지 고치세요.
             git commit/push는 하지 마세요. 워크플로가 검사 후 자동으로 올립니다.
@@ -97,16 +102,23 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           NEWFILE=$(git diff --cached --name-only --diff-filter=A -- data/posts | head -1)
-          if [ -n "$NEWFILE" ]; then python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$NEWFILE" > /tmp/slug.txt; fi
-          TITLES=$(git diff --cached --name-only --diff-filter=A -- data/posts | sed 's#data/posts/##; s#\.json##' | paste -sd ', ')
-          git commit -m "새 글: ${TITLES}"
+          MODFILE=$(git diff --cached --name-only --diff-filter=M -- data/posts | head -1)
+          PFILE=${NEWFILE:-$MODFILE}
+          if [ -n "$PFILE" ]; then python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$PFILE" > /tmp/slug.txt; fi
+          if [ -n "$NEWFILE" ]; then
+            TITLES=$(git diff --cached --name-only --diff-filter=A -- data/posts | sed 's#data/posts/##; s#\.json##' | paste -sd ', ')
+            git commit -m "새 글: ${TITLES}"
+          else
+            TITLES=$(git diff --cached --name-only --diff-filter=M -- data/posts | sed 's#data/posts/##; s#\.json##' | paste -sd ', ')
+            git commit -m "글 보강: ${TITLES:-사이트 갱신}"
+          fi
           git pull --rebase origin main
           git push origin HEAD:main
 
       - name: 사이트 반영 확인 (20분 안에 안 뜨면 실패로 표시 → 메일 알림)
         run: |
           SLUG=$(cat /tmp/slug.txt 2>/dev/null)
-          if [ -z "$SLUG" ]; then echo "새 글 없음 - 확인 생략"; exit 0; fi
+          if [ -z "$SLUG" ]; then echo "새·보강 글 없음 - 확인 생략"; exit 0; fi
           URL="https://stantournaver.com/travel/$SLUG/"
           for i in $(seq 1 40); do
             CODE=$(curl -s -o /dev/null -w "%{http_code}" "$URL?check=$i")
@@ -120,7 +132,7 @@ jobs:
         continue-on-error: true
         run: |
           SLUG=$(cat /tmp/slug.txt 2>/dev/null)
-          if [ -z "$SLUG" ]; then echo "새 글 없음 - 생략"; exit 0; fi
+          if [ -z "$SLUG" ]; then echo "새·보강 글 없음 - 생략"; exit 0; fi
           H=stantournaver.com
           KEY=921ff52c1a18cf9a4d1fc9fe0671dd1d
           BODY="{\"host\":\"$H\",\"key\":\"$KEY\",\"keyLocation\":\"https://$H/$KEY.txt\",\"urlList\":[\"https://$H/travel/$SLUG/\",\"https://$H/\"]}"
