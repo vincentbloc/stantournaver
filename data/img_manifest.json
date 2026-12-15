@@ -2738,5 +2738,25 @@
    "h": 860,
    "kw": "kazakhstan-7n8d-course-tips"
   }
+ ],
+ "uzbekistan-march-weather": [
+  {
+   "file": "uzbekistan-march-weather-uzbekistan-march-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-march-weather-facts"
+  },
+  {
+   "file": "uzbekistan-march-weather-uzbekistan-march-weather-compare.jpg",
+   "w": 1200,
+   "h": 726,
+   "kw": "uzbekistan-march-weather-compare"
+  },
+  {
+   "file": "uzbekistan-march-weather-uzbekistan-march-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzbekistan-march-weather-tips"
+  }
  ]
 }
