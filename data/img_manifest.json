@@ -2758,5 +2758,25 @@
    "h": 816,
    "kw": "uzbekistan-march-weather-tips"
   }
+ ],
+ "almaty-march-weather": [
+  {
+   "file": "almaty-march-weather-almaty-march-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "almaty-march-weather-facts"
+  },
+  {
+   "file": "almaty-march-weather-almaty-march-weather-steps.jpg",
+   "w": 1200,
+   "h": 1077,
+   "kw": "almaty-march-weather-steps"
+  },
+  {
+   "file": "almaty-march-weather-almaty-march-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "almaty-march-weather-tips"
+  }
  ]
 }
