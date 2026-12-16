@@ -2824,5 +2824,25 @@
    "h": 816,
    "kw": "khiva-1n2d-tips"
   }
+ ],
+ "kyrgyzstan-safety": [
+  {
+   "file": "kyrgyzstan-safety-kyrgyzstan-safety-facts.jpg",
+   "w": 1200,
+   "h": 814,
+   "kw": "kyrgyzstan-safety-facts"
+  },
+  {
+   "file": "kyrgyzstan-safety-kyrgyzstan-safety-compare.jpg",
+   "w": 1200,
+   "h": 726,
+   "kw": "kyrgyzstan-safety-compare"
+  },
+  {
+   "file": "kyrgyzstan-safety-kyrgyzstan-safety-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "kyrgyzstan-safety-tips"
+  }
  ]
 }
