@@ -2804,5 +2804,25 @@
    "h": 816,
    "kw": "samarkand-2n3d-course-tips"
   }
+ ],
+ "khiva-1n2d-course": [
+  {
+   "file": "khiva-1n2d-course-khiva-1n2d-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "khiva-1n2d-facts"
+  },
+  {
+   "file": "khiva-1n2d-course-khiva-1n2d-timebar.jpg",
+   "w": 1200,
+   "h": 894,
+   "kw": "khiva-1n2d-timebar"
+  },
+  {
+   "file": "khiva-1n2d-course-khiva-1n2d-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "khiva-1n2d-tips"
+  }
  ]
 }
