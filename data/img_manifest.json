@@ -2844,5 +2844,25 @@
    "h": 816,
    "kw": "kyrgyzstan-safety-tips"
   }
+ ],
+ "bishkek-hotels": [
+  {
+   "file": "bishkek-hotels-bishkek-hotels-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "bishkek-hotels-facts"
+  },
+  {
+   "file": "bishkek-hotels-bishkek-hotels-steps.jpg",
+   "w": 1200,
+   "h": 1077,
+   "kw": "bishkek-hotels-steps"
+  },
+  {
+   "file": "bishkek-hotels-bishkek-hotels-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "bishkek-hotels-tips"
+  }
  ]
 }
