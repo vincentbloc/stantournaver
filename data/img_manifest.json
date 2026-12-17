@@ -2864,5 +2864,31 @@
    "h": 816,
    "kw": "bishkek-hotels-tips"
   }
+ ],
+ "astana-hotels": [
+  {
+   "file": "astana-hotels-astana-hotels-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "astana-hotels-facts"
+  },
+  {
+   "file": "astana-hotels-astana-hotels-rank.jpg",
+   "w": 1200,
+   "h": 770,
+   "kw": "astana-hotels-rank"
+  },
+  {
+   "file": "astana-hotels-astana-hotels-checklist.jpg",
+   "w": 1200,
+   "h": 590,
+   "kw": "astana-hotels-checklist"
+  },
+  {
+   "file": "astana-hotels-astana-hotels-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "astana-hotels-tips"
+  }
  ]
 }

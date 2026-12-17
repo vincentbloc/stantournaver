@@ -2269,7 +2269,8 @@
    "아스타나 숙소 위치"
   ],
   "scene": "city_night",
-  "status": "todo"
+  "status": "done",
+  "post": "astana-hotels"
  },
  {
   "id": 144,
