@@ -2916,5 +2916,31 @@
    "h": 816,
    "kw": "issyk-kul-hotels-tips"
   }
+ ],
+ "tashkent-one-month": [
+  {
+   "file": "tashkent-one-month-tashkent-one-month-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "tashkent-one-month-facts"
+  },
+  {
+   "file": "tashkent-one-month-tashkent-one-month-compare.jpg",
+   "w": 1200,
+   "h": 763,
+   "kw": "tashkent-one-month-compare"
+  },
+  {
+   "file": "tashkent-one-month-tashkent-one-month-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "tashkent-one-month-steps"
+  },
+  {
+   "file": "tashkent-one-month-tashkent-one-month-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "tashkent-one-month-tips"
+  }
  ]
 }
