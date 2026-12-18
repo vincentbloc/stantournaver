@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://stantournaver.com/</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://stantournaver.com/assets/thumb/og-main.jpg</image:loc></image:image></url>
+  <url><loc>https://stantournaver.com/tools/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://stantournaver.com/travel/</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://stantournaver.com/assets/thumb/og-main.jpg</image:loc></image:image></url>
   <url><loc>https://stantournaver.com/uzbekistan/</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://stantournaver.com/assets/thumb/uzbekistan.jpg</image:loc></image:image></url>
   <url><loc>https://stantournaver.com/kazakhstan/</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://stantournaver.com/assets/thumb/kazakhstan.jpg</image:loc></image:image></url>

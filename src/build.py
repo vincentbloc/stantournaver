@@ -64,6 +64,7 @@ a{color:var(--ac)}
 .topbar .wrap{max-width:1040px;display:flex;align-items:center;justify-content:space-between;height:58px}
 .logo{font-weight:900;font-size:18px;text-decoration:none;color:var(--ink);letter-spacing:-.02em}.logo span{color:#1f4d9e}
 .top-cta{font-size:14px;font-weight:700;color:#fff;background:var(--naver);text-decoration:none;padding:7px 13px;border-radius:8px}
+.top-r{display:flex;align-items:center;gap:6px}.top-tool{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:8px}.top-tool:hover{background:var(--alt)}
 .crumb{font-size:13px;color:var(--soft);padding:22px 0 0}.crumb a{color:var(--soft);text-decoration:none}
 .head{padding:14px 0 6px}
 .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
@@ -232,6 +233,7 @@ a{{color:inherit}}
 .topbar .wrap{{display:flex;align-items:center;justify-content:space-between;height:60px}}
 .logo{{font-weight:900;font-size:19px;text-decoration:none;letter-spacing:-.02em}}.logo span{{color:var(--brand)}}
 .top-cta{{font-size:14px;font-weight:700;color:#fff;background:var(--naver);text-decoration:none;padding:8px 14px;border-radius:8px}}
+.top-r{{display:flex;align-items:center;gap:6px}}.top-tool{{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;padding:8px 10px;border-radius:8px}}.top-tool:hover{{background:var(--alt)}}
 .hero{{background:#fff;border-bottom:1px solid var(--line);padding:28px 0 24px}}
 .hero h1{{font-size:clamp(24px,4.4vw,32px);line-height:1.35;letter-spacing:-.02em}}
 .hero p{{color:var(--soft);margin-top:10px;font-size:16px}}
@@ -282,7 +284,7 @@ footer a{{color:var(--soft)}}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><a class="logo" href="/">중앙아시아<span>여행</span>가이드</a><a class="top-cta" href="{CAFE}" target="_blank" rel="noopener">카페 가입</a></div></div>
+<div class="topbar"><div class="wrap"><a class="logo" href="/">중앙아시아<span>여행</span>가이드</a><span class="top-r"><a class="top-tool" href="/tools/">여행 도구</a><a class="top-cta" href="{CAFE}" target="_blank" rel="noopener">카페 가입</a></span></div></div>
 
 <section class="hero"><div class="wrap">
 <h1>중앙아시아 여행 글 모음</h1>
