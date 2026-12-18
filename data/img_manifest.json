@@ -2890,5 +2890,31 @@
    "h": 816,
    "kw": "astana-hotels-tips"
   }
+ ],
+ "issyk-kul-hotels": [
+  {
+   "file": "issyk-kul-hotels-issyk-kul-hotels-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "issyk-kul-hotels-facts"
+  },
+  {
+   "file": "issyk-kul-hotels-issyk-kul-hotels-timebar.jpg",
+   "w": 1200,
+   "h": 782,
+   "kw": "issyk-kul-hotels-timebar"
+  },
+  {
+   "file": "issyk-kul-hotels-issyk-kul-hotels-months.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "issyk-kul-hotels-months"
+  },
+  {
+   "file": "issyk-kul-hotels-issyk-kul-hotels-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "issyk-kul-hotels-tips"
+  }
  ]
 }
