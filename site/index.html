@@ -143,6 +143,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--marigold);outline-
   overflow:hidden;
 }
 .hero svg.tiles{position:absolute;inset:0;width:100%;height:100%;opacity:.14}
+.hero.photo{background:linear-gradient(180deg,rgba(12,24,52,.58) 0%,rgba(12,24,52,.72) 60%,rgba(12,24,52,.86) 100%),url(/assets/photo/hero.webp) center 40%/cover,#15336b}
+.hero.photo svg.tiles{display:none}
+.country-photo{margin:0 0 22px;border-radius:14px;overflow:hidden;aspect-ratio:21/9;background:#e9e3d3}
+.country-photo img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:640px){.country-photo{aspect-ratio:16/10}}
+
 .hero .wrap{position:relative;padding-top:72px;padding-bottom:64px}
 .hero-kicker{
   display:inline-block;
@@ -368,7 +374,7 @@ footer p{color:#c6d4ee;margin-bottom:6px}
   </div>
 </div>
 
-<header class="hero">
+<header class="hero photo">
   <svg class="tiles" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <pattern id="girih" width="88" height="88" patternUnits="userSpaceOnUse">
@@ -472,6 +478,7 @@ footer p{color:#c6d4ee;margin-bottom:6px}
 
 <section id="uzbekistan" data-tone="turquoise">
   <div class="h2-band"><h2>우즈베키스탄 — 실크로드 여행의 정석</h2></div>
+  <figure class="country-photo"><img src="/assets/photo/uzbekistan.webp" alt="푸른 타일 돔과 미나레트가 솟은 우즈베키스탄 실크로드 도시" width="1344" height="768" loading="lazy" decoding="async"></figure>
   <p>중앙아시아 여행을 처음 계획한다면 대부분 우즈베키스탄에서 시작합니다. 사마르칸트, 부하라, 히바로 이어지는 실크로드 고도 3곳이 모두 모여 있고, 고속철도 아프로시욥이 도시들을 연결해 이동도 편합니다. 치안이 좋고 물가가 낮아 혼자 여행하기에도 부담이 적습니다.</p>
 
   <article class="country" style="--flag:#2f9e8f">
@@ -498,6 +505,7 @@ footer p{color:#c6d4ee;margin-bottom:6px}
 
 <section id="kazakhstan" data-tone="marigold">
   <div class="h2-band"><h2>카자흐스탄 — 도시와 대자연을 한 번에</h2></div>
+  <figure class="country-photo"><img src="/assets/photo/kazakhstan.webp" alt="붉은 바위 협곡이 펼쳐진 카자흐스탄 차린 캐니언" width="1344" height="768" loading="lazy" decoding="async"></figure>
   <p>카자흐스탄은 세계에서 아홉 번째로 큰 나라답게 풍경의 스케일이 다릅니다. 여행의 중심은 수도 아스타나가 아니라 남부의 옛 수도 <strong>알마티</strong>입니다. 도시 자체는 카페와 공원이 많은 세련된 분위기인데, 차로 두세 시간만 나가면 협곡과 고산 호수가 펼쳐집니다.</p>
 
   <article class="country" style="--flag:#2aa8d8">
@@ -524,6 +532,7 @@ footer p{color:#c6d4ee;margin-bottom:6px}
 
 <section id="kyrgyzstan" data-tone="pome">
   <div class="h2-band"><h2>키르기스스탄 — 중앙아시아의 스위스</h2></div>
+  <figure class="country-photo"><img src="/assets/photo/kyrgyzstan.webp" alt="설산에 둘러싸인 호수와 초원 위 유르트, 키르기스스탄" width="1344" height="768" loading="lazy" decoding="async"></figure>
   <p>국토의 90% 이상이 산악 지대인 키르기스스탄은 트레킹과 자연 여행을 좋아하는 사람에게 가장 잘 맞는 나라입니다. 무비자 기간은 2026년 1월부터 60일 기간 중 최대 30일로 바뀌었으니, 길게 머물 계획이라면 일수를 먼저 계산하세요.</p>
 
   <article class="country" style="--flag:#d8453e">
@@ -550,6 +559,7 @@ footer p{color:#c6d4ee;margin-bottom:6px}
 
 <section id="pamir" data-tone="turquoise">
   <div class="h2-band"><h2>타지키스탄·투르크메니스탄 — 한 걸음 더 깊은 여행</h2></div>
+  <figure class="country-photo"><img src="/assets/photo/tajikistan.webp" alt="높은 산 사이로 이어지는 타지키스탄 파미르 하이웨이" width="1344" height="768" loading="lazy" decoding="async"></figure>
   <p>두 나라는 접근성이 낮은 만큼 다녀온 사람도 드뭅니다. 중앙아시아를 한 번 경험한 뒤 더 깊이 들어가고 싶을 때 선택하는 여행지입니다.</p>
 
   <article class="country" style="--flag:#3f7e44">
