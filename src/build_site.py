@@ -253,7 +253,7 @@ def render_post(p, man):
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body style="--ac:{ac}">
-<div class="topbar"><div class="wrap"><a class="logo" href="/">중앙아시아<span>여행</span>가이드</a><a class="top-cta" href="{CAFE}" target="_blank" rel="noopener">카페 가입</a></div></div>
+<div class="topbar"><div class="wrap"><a class="logo" href="/">중앙아시아<span>여행</span>가이드</a><span class="top-r"><a class="top-tool" href="/tools/">여행 도구</a><a class="top-cta" href="{CAFE}" target="_blank" rel="noopener">카페 가입</a></span></div></div>
 <main class="wrap">
 <nav class="crumb" aria-label="현재 위치"><a href="/">중앙아시아 여행 가이드</a> › <a href="/travel/#{p['cat']}">{CAT[p['cat']]}</a> › {(f'<a href="{hub_of(p)["path"]}">{esc(hub_of(p)["city"])} 여행 총정리</a>' if hub_of(p) else esc(p['city']))}</nav>
 <header class="head">
@@ -285,6 +285,7 @@ def write_sitemap(man):
     def entry(u, imgs, d=None):
         return f"  <url><loc>{SITE}{u}</loc><lastmod>{d or B.LATEST}</lastmod>" + "".join(f"<image:image><image:loc>{i}</image:loc></image:image>" for i in imgs) + "</url>\n"
     sm += entry("/", [thumb_url("og-main")])
+    sm += entry("/tools/", [])
     sm += entry("/travel/", [thumb_url("og-main")])
     for h in HUBS: sm += entry(h["path"], [thumb_url(h["slug"])])
     for p in POSTS: sm += entry(p["path"], [thumb_url(p["slug"])] + [f"{SITE}/assets/img/{m['file']}" for m in man[p["slug"]]], p["date"])
