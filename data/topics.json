@@ -2320,6 +2320,167 @@
    "아스타나 직항"
   ],
   "scene": "city_night",
+  "status": "done",
+  "post": "astana-2n3d-course"
+ },
+ {
+  "id": 147,
+  "topic": "부하라 2박3일 코스: 구시가 하루·근교 하루로 나누는 일정과 히바·사마르칸트 연결",
+  "slug": "bukhara-2n3d-course",
+  "city": "부하라",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "부하라 2박3일",
+   "부하라 여행 코스",
+   "부하라 일정",
+   "우즈베키스탄 자유여행"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 148,
+  "topic": "타슈켄트 2박3일 코스: 도착·출국 도시로 쓰는 일정과 지하철·바자르 동선",
+  "slug": "tashkent-2n3d-course",
+  "city": "타슈켄트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "타슈켄트 2박3일",
+   "타슈켄트 여행 코스",
+   "타슈켄트 일정",
+   "타슈켄트 자유여행"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 149,
+  "topic": "비슈케크 2박3일 코스: 시내 하루와 근교 알라아르차·부라나 탑 고르는 법",
+  "slug": "bishkek-2n3d-course",
+  "city": "비슈케크",
+  "region": "kg",
+  "cat": "city",
+  "keywords": [
+   "비슈케크 2박3일",
+   "비슈케크 여행 코스",
+   "비슈케크 일정",
+   "키르기스스탄 자유여행"
+  ],
+  "scene": "snow_mountain",
+  "status": "todo"
+ },
+ {
+  "id": 150,
+  "topic": "이식쿨 2박3일 코스: 북쪽 촐폰아타와 남쪽 협곡을 묶는 일정과 이동 시간",
+  "slug": "issyk-kul-2n3d-course",
+  "city": "이식쿨",
+  "region": "kg",
+  "cat": "nature",
+  "keywords": [
+   "이식쿨 2박3일",
+   "이식쿨 여행 코스",
+   "이식쿨 일정",
+   "키르기스스탄 여행 코스"
+  ],
+  "scene": "mountain_lake",
+  "status": "todo"
+ },
+ {
+  "id": 151,
+  "topic": "키르기스스탄 가는 법: 인천-비슈케크 직항·경유 노선과 알마티 육로 비교",
+  "slug": "kyrgyzstan-how-to-get",
+  "city": "비슈케크",
+  "region": "kg",
+  "cat": "prep",
+  "keywords": [
+   "키르기스스탄 가는 법",
+   "비슈케크 직항",
+   "키르기스스탄 항공권",
+   "알마티 비슈케크"
+  ],
+  "scene": "highland_road",
+  "status": "todo"
+ },
+ {
+  "id": 152,
+  "topic": "아스타나 맛집과 카자흐 음식: 좌안·우안 식당 고르는 법과 겨울 실내 식사",
+  "slug": "astana-food",
+  "city": "아스타나",
+  "region": "kz",
+  "cat": "city",
+  "keywords": [
+   "아스타나 맛집",
+   "아스타나 식당",
+   "카자흐스탄 음식",
+   "아스타나 여행"
+  ],
+  "scene": "bazaar",
+  "status": "todo"
+ },
+ {
+  "id": 153,
+  "topic": "히바 숙소 고르기: 이찬칼라 성 안·성 밖 숙소 장단점과 기차역 거리",
+  "slug": "khiva-hotels",
+  "city": "히바",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "히바 숙소",
+   "히바 호텔",
+   "이찬칼라 숙소",
+   "우즈베키스탄 숙소"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 154,
+  "topic": "카라콜 숙소 고르기: 스키·트레킹 목적별 지역과 겨울 난방 확인법",
+  "slug": "karakol-hotels",
+  "city": "카라콜",
+  "region": "kg",
+  "cat": "prep",
+  "keywords": [
+   "카라콜 숙소",
+   "카라콜 호텔",
+   "카라콜 게스트하우스",
+   "키르기스스탄 숙소"
+  ],
+  "scene": "snow_mountain",
+  "status": "todo"
+ },
+ {
+  "id": 155,
+  "topic": "우즈베키스탄 4월 날씨와 옷차림: 도시별 기온·비 오는 날과 꽃 시즌 일정",
+  "slug": "uzbekistan-april-weather",
+  "city": "우즈베키스탄",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "우즈베키스탄 4월 날씨",
+   "타슈켄트 4월 날씨",
+   "사마르칸트 4월",
+   "우즈베키스탄 옷차림"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 156,
+  "topic": "알마티 4월 날씨와 옷차림: 봄 기온·산 위 눈과 4월에 되는 것 안 되는 것",
+  "slug": "almaty-april-weather",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "알마티 4월 날씨",
+   "알마티 옷차림",
+   "카자흐스탄 4월",
+   "알마티 봄 여행"
+  ],
+  "scene": "snow_mountain",
   "status": "todo"
  },
  {
