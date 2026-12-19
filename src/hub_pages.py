@@ -103,6 +103,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #e29a2f;outline-offset:2
 .topbar .cta{background:var(--naver);font-size:.86rem;font-weight:700;padding:6px 13px;border-radius:8px}
 .hero{position:relative;color:#fff;background:linear-gradient(152deg,var(--dark) 0%%,var(--mid) 58%%,var(--ac) 125%%);overflow:hidden}
 .hero svg.tiles{position:absolute;inset:0;width:100%%;height:100%%;opacity:.13}
+.hero.photo{background-size:cover;background-position:center}
+.hero.photo .wrap{padding-top:64px;padding-bottom:96px}
 .hero .wrap{position:relative;padding-top:44px;padding-bottom:78px}
 .crumb{font-size:.86rem;color:rgba(255,255,255,.85);margin-bottom:18px}
 .crumb a{color:#fff}
@@ -217,6 +219,12 @@ TILES = """<svg class="tiles" aria-hidden="true" xmlns="http://www.w3.org/2000/s
 def render(h):
     url = f"{SITE}/{h['slug']}/"
     thumb = f"{SITE}/assets/thumb/{h['slug']}.jpg"
+    # 국가 대표 사진(site/assets/photo/<slug>.webp)이 있으면 히어로 배경으로 쓴다
+    has_photo = os.path.exists(os.path.join(OUT, "assets", "photo", f"{h['slug']}.webp"))
+    hero_cls = " photo" if has_photo else ""
+    hero_style = (f' style="background-image:linear-gradient(180deg,rgba(10,20,40,.55),rgba(10,20,40,.78)),'
+                  'url(/assets/photo/' + h['slug'] + '.webp)"') if has_photo else ""
+    hero_tiles = "" if has_photo else TILES
     ac, dark = h["accent"]
     css = CSS % dict(ac=ac, dark=dark, mid=mix(dark, ac, .42), tint=mix("#ffffff", ac, .11))
     toc, body = [], []
@@ -275,7 +283,7 @@ def render(h):
 </head>
 <body>
 <div class="topbar"><div class="wrap"><a href="/">{SITE_NAME}</a><a class="cta" href="{CAFE_GO}" target="_blank" rel="noopener">카페 가입</a></div></div>
-<header class="hero">{TILES}<div class="wrap">
+<header class="hero{hero_cls}"{hero_style}>{hero_tiles}<div class="wrap">
 <nav class="crumb" aria-label="현재 위치"><a href="/">{SITE_NAME}</a> › {esc(h['name'])}</nav>
 <h1>{esc(h['name'])} 여행 총정리<span>{esc(h['h1_sub'])}</span></h1>
 <p class="lede">{esc(h['lede'])}</p>
