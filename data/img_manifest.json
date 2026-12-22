@@ -3098,5 +3098,31 @@
    "h": 905,
    "kw": "kyrgyzstan-how-to-get-tips"
   }
+ ],
+ "astana-food": [
+  {
+   "file": "astana-food-astana-food-facts.jpg",
+   "w": 1200,
+   "h": 814,
+   "kw": "astana-food-facts"
+  },
+  {
+   "file": "astana-food-astana-food-rank.jpg",
+   "w": 1200,
+   "h": 902,
+   "kw": "astana-food-rank"
+  },
+  {
+   "file": "astana-food-astana-food-timebar.jpg",
+   "w": 1200,
+   "h": 782,
+   "kw": "astana-food-timebar"
+  },
+  {
+   "file": "astana-food-astana-food-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "astana-food-tips"
+  }
  ]
 }
