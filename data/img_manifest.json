@@ -3124,5 +3124,31 @@
    "h": 816,
    "kw": "astana-food-tips"
   }
+ ],
+ "khiva-hotels": [
+  {
+   "file": "khiva-hotels-khiva-hotels-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "khiva-hotels-facts"
+  },
+  {
+   "file": "khiva-hotels-khiva-hotels-inside-outside.jpg",
+   "w": 1200,
+   "h": 749,
+   "kw": "khiva-hotels-inside-outside"
+  },
+  {
+   "file": "khiva-hotels-khiva-hotels-winter-check.jpg",
+   "w": 1200,
+   "h": 590,
+   "kw": "khiva-hotels-winter-check"
+  },
+  {
+   "file": "khiva-hotels-khiva-hotels-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "khiva-hotels-tips"
+  }
  ]
 }
