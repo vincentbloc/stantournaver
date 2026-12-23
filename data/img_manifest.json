@@ -3176,5 +3176,25 @@
    "h": 816,
    "kw": "karakol-hotels-tips"
   }
+ ],
+ "uzbekistan-april-weather": [
+  {
+   "file": "uzbekistan-april-weather-uzbekistan-april-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-april-weather-facts"
+  },
+  {
+   "file": "uzbekistan-april-weather-uzbekistan-april-weather-steps.jpg",
+   "w": 1200,
+   "h": 1077,
+   "kw": "uzbekistan-april-weather-steps"
+  },
+  {
+   "file": "uzbekistan-april-weather-uzbekistan-april-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzbekistan-april-weather-tips"
+  }
  ]
 }
