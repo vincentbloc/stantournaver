@@ -3150,5 +3150,31 @@
    "h": 816,
    "kw": "khiva-hotels-tips"
   }
+ ],
+ "karakol-hotels": [
+  {
+   "file": "karakol-hotels-karakol-hotels-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "karakol-hotels-facts"
+  },
+  {
+   "file": "karakol-hotels-karakol-hotels-areas.jpg",
+   "w": 1200,
+   "h": 902,
+   "kw": "karakol-hotels-areas"
+  },
+  {
+   "file": "karakol-hotels-karakol-hotels-season.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "karakol-hotels-season"
+  },
+  {
+   "file": "karakol-hotels-karakol-hotels-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "karakol-hotels-tips"
+  }
  ]
 }
