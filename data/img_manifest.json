@@ -3196,5 +3196,25 @@
    "h": 816,
    "kw": "uzbekistan-april-weather-tips"
   }
+ ],
+ "almaty-april-weather": [
+  {
+   "file": "almaty-april-weather-almaty-april-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "almaty-april-weather-facts"
+  },
+  {
+   "file": "almaty-april-weather-almaty-april-weather-timebar.jpg",
+   "w": 1200,
+   "h": 782,
+   "kw": "almaty-april-weather-timebar"
+  },
+  {
+   "file": "almaty-april-weather-almaty-april-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "almaty-april-weather-tips"
+  }
  ]
 }

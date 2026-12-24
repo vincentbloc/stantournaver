@@ -2490,7 +2490,8 @@
    "알마티 봄 여행"
   ],
   "scene": "snow_mountain",
-  "status": "todo"
+  "status": "done",
+  "post": "almaty-april-weather"
  },
  {
   "id": 102,
@@ -2632,6 +2633,166 @@
    "마르구조르 호수",
    "판지켄트",
    "타지키스탄 호수"
+  ],
+  "scene": "mountain_lake",
+  "status": "todo"
+ },
+ {
+  "id": 157,
+  "topic": "알마티 2박3일 코스: 시내·콕토베·침불락 짧은 일정과 동선",
+  "slug": "almaty-2n3d-course",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "city",
+  "keywords": [
+   "알마티 2박3일",
+   "알마티 여행 코스",
+   "알마티 짧은 일정",
+   "알마티 일정"
+  ],
+  "scene": "snow_mountain",
+  "status": "todo"
+ },
+ {
+  "id": 158,
+  "topic": "사마르칸트 1박2일 코스: 레기스탄·샤히진다 핵심 동선과 기차 시간 맞추기",
+  "slug": "samarkand-1n2d-course",
+  "city": "사마르칸트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "사마르칸트 1박2일",
+   "사마르칸트 여행 코스",
+   "사마르칸트 일정",
+   "사마르칸트 당일"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 159,
+  "topic": "비슈케크 공항 가이드: 마나스 공항에서 시내 가는 법·환전·유심",
+  "slug": "bishkek-airport-guide",
+  "city": "비슈케크",
+  "region": "kg",
+  "cat": "prep",
+  "keywords": [
+   "비슈케크 공항",
+   "마나스 공항",
+   "비슈케크 공항 시내",
+   "키르기스스탄 공항"
+  ],
+  "scene": "taxi",
+  "status": "todo"
+ },
+ {
+  "id": 160,
+  "topic": "히바 맛집과 전통 음식: 이찬칼라 안팎 식당 고르는 법·호레즘 요리",
+  "slug": "khiva-food",
+  "city": "히바",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "히바 맛집",
+   "히바 음식",
+   "호레즘 음식",
+   "히바 식당"
+  ],
+  "scene": "bazaar",
+  "status": "todo"
+ },
+ {
+  "id": 161,
+  "topic": "카라콜 맛집: 아시안푸, 둥간 음식과 현지 식당 고르는 법",
+  "slug": "karakol-food",
+  "city": "카라콜",
+  "region": "kg",
+  "cat": "city",
+  "keywords": [
+   "카라콜 맛집",
+   "카라콜 음식",
+   "아시안푸",
+   "키르기스스탄 음식"
+  ],
+  "scene": "bazaar",
+  "status": "todo"
+ },
+ {
+  "id": 162,
+  "topic": "비슈케크 한달살기: 숙소·생활비·비자 30일 체류 조건 정리",
+  "slug": "bishkek-one-month",
+  "city": "비슈케크",
+  "region": "kg",
+  "cat": "prep",
+  "keywords": [
+   "비슈케크 한달살기",
+   "키르기스스탄 한달살기",
+   "비슈케크 생활비",
+   "키르기스스탄 장기 체류"
+  ],
+  "scene": "city_night",
+  "status": "todo"
+ },
+ {
+  "id": 163,
+  "topic": "사마르칸트 부하라 이동: 고속열차·일반열차·택시 비교와 예매 팁",
+  "slug": "samarkand-bukhara-transfer",
+  "city": "부하라",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "사마르칸트 부하라 기차",
+   "사마르칸트 부하라 이동",
+   "부하라 가는 법",
+   "우즈베키스탄 기차"
+  ],
+  "scene": "train",
+  "status": "todo"
+ },
+ {
+  "id": 164,
+  "topic": "아스타나 알마티 이동: 비행기·고속열차·야간열차 비교",
+  "slug": "astana-almaty-transfer",
+  "city": "아스타나",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "아스타나 알마티 이동",
+   "아스타나 알마티 기차",
+   "카자흐스탄 국내선",
+   "카자흐스탄 기차"
+  ],
+  "scene": "train",
+  "status": "todo"
+ },
+ {
+  "id": 165,
+  "topic": "우즈베키스탄 5월 날씨와 옷차림: 도시별 기온·더위 시작과 되는 일정",
+  "slug": "uzbekistan-may-weather",
+  "city": "우즈베키스탄",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "우즈베키스탄 5월 날씨",
+   "우즈베키스탄 5월 옷차림",
+   "사마르칸트 5월 날씨",
+   "타슈켄트 5월 날씨"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 166,
+  "topic": "알마티 5월 날씨와 옷차림: 초여름 기온·비 오는 날과 호수 트레킹 시작",
+  "slug": "almaty-may-weather",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "알마티 5월 날씨",
+   "알마티 5월 옷차림",
+   "카자흐스탄 5월 날씨",
+   "알마티 초여름"
   ],
   "scene": "mountain_lake",
   "status": "todo"
