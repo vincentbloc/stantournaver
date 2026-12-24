@@ -3216,5 +3216,25 @@
    "h": 816,
    "kw": "almaty-april-weather-tips"
   }
+ ],
+ "almaty-2n3d-course": [
+  {
+   "file": "almaty-2n3d-course-almaty-2n3d-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "almaty-2n3d-facts"
+  },
+  {
+   "file": "almaty-2n3d-course-almaty-2n3d-compare.jpg",
+   "w": 1200,
+   "h": 749,
+   "kw": "almaty-2n3d-compare"
+  },
+  {
+   "file": "almaty-2n3d-course-almaty-2n3d-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "almaty-2n3d-tips"
+  }
  ]
 }
