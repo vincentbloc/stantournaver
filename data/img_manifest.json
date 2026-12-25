@@ -3262,5 +3262,31 @@
    "h": 816,
    "kw": "samarkand-1n2d-tips"
   }
+ ],
+ "bishkek-one-month": [
+  {
+   "file": "bishkek-one-month-bishkek-one-month-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "bishkek-one-month-facts"
+  },
+  {
+   "file": "bishkek-one-month-bishkek-one-month-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "bishkek-one-month-steps"
+  },
+  {
+   "file": "bishkek-one-month-bishkek-one-month-months.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "bishkek-one-month-months"
+  },
+  {
+   "file": "bishkek-one-month-bishkek-one-month-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "bishkek-one-month-tips"
+  }
  ]
 }
