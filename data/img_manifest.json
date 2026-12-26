@@ -3288,5 +3288,25 @@
    "h": 816,
    "kw": "bishkek-one-month-tips"
   }
+ ],
+ "bukhara-food": [
+  {
+   "file": "bukhara-food-bukhara-food-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "bukhara-food-facts"
+  },
+  {
+   "file": "bukhara-food-bukhara-food-timebar.jpg",
+   "w": 1200,
+   "h": 670,
+   "kw": "bukhara-food-timebar"
+  },
+  {
+   "file": "bukhara-food-bukhara-food-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "bukhara-food-tips"
+  }
  ]
 }
