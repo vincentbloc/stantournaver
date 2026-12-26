@@ -3308,5 +3308,31 @@
    "h": 816,
    "kw": "bukhara-food-tips"
   }
+ ],
+ "samarkand-bukhara-transfer": [
+  {
+   "file": "samarkand-bukhara-transfer-samarkand-bukhara-transfer-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "samarkand-bukhara-transfer-facts"
+  },
+  {
+   "file": "samarkand-bukhara-transfer-samarkand-bukhara-transfer-compare.jpg",
+   "w": 1200,
+   "h": 726,
+   "kw": "samarkand-bukhara-transfer-compare"
+  },
+  {
+   "file": "samarkand-bukhara-transfer-samarkand-bukhara-transfer-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "samarkand-bukhara-transfer-steps"
+  },
+  {
+   "file": "samarkand-bukhara-transfer-samarkand-bukhara-transfer-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "samarkand-bukhara-transfer-tips"
+  }
  ]
 }
