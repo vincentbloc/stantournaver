@@ -3334,5 +3334,31 @@
    "h": 816,
    "kw": "samarkand-bukhara-transfer-tips"
   }
+ ],
+ "ulugbek-observatory": [
+  {
+   "file": "ulugbek-observatory-ulugbek-observatory-facts.jpg",
+   "w": 1200,
+   "h": 834,
+   "kw": "ulugbek-observatory-facts"
+  },
+  {
+   "file": "ulugbek-observatory-ulugbek-observatory-rank.jpg",
+   "w": 1200,
+   "h": 770,
+   "kw": "ulugbek-observatory-rank"
+  },
+  {
+   "file": "ulugbek-observatory-ulugbek-observatory-checklist.jpg",
+   "w": 1200,
+   "h": 590,
+   "kw": "ulugbek-observatory-checklist"
+  },
+  {
+   "file": "ulugbek-observatory-ulugbek-observatory-tips.jpg",
+   "w": 1200,
+   "h": 883,
+   "kw": "ulugbek-observatory-tips"
+  }
  ]
 }
