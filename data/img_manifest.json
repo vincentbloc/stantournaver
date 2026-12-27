@@ -3360,5 +3360,31 @@
    "h": 883,
    "kw": "ulugbek-observatory-tips"
   }
+ ],
+ "uzbekistan-wine": [
+  {
+   "file": "uzbekistan-wine-uzbekistan-wine-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-wine-facts"
+  },
+  {
+   "file": "uzbekistan-wine-uzbekistan-wine-compare.jpg",
+   "w": 1200,
+   "h": 726,
+   "kw": "uzbekistan-wine-compare"
+  },
+  {
+   "file": "uzbekistan-wine-uzbekistan-wine-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "uzbekistan-wine-steps"
+  },
+  {
+   "file": "uzbekistan-wine-uzbekistan-wine-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzbekistan-wine-tips"
+  }
  ]
 }
