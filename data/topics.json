@@ -2558,7 +2558,7 @@
    "부하라 밤"
   ],
   "scene": "dome_city",
-  "status": "todo"
+  "status": "skip"
  },
  {
   "id": 106,
@@ -2574,7 +2574,8 @@
    "타슈켄트 가볼만한곳"
   ],
   "scene": "dome_city",
-  "status": "todo"
+  "status": "done",
+  "post": "tashkent-amir-timur-museum"
  },
  {
   "id": 107,
