@@ -2705,7 +2705,8 @@
    "히바 식당"
   ],
   "scene": "bazaar",
-  "status": "todo"
+  "status": "done",
+  "post": "khiva-food"
  },
  {
   "id": 161,
@@ -2801,6 +2802,166 @@
    "알마티 5월 옷차림",
    "카자흐스탄 5월 날씨",
    "알마티 초여름"
+  ],
+  "scene": "mountain_lake",
+  "status": "todo"
+ },
+ {
+  "id": 167,
+  "topic": "우즈베키스탄 4박5일 코스: 타슈켄트·사마르칸트·부하라 동선과 열차 예약",
+  "slug": "uzbekistan-4n5d-course",
+  "city": "우즈베키스탄",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "우즈베키스탄 4박5일",
+   "우즈베키스탄 여행 코스",
+   "사마르칸트 부하라 일정",
+   "우즈베키스탄 자유여행"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 168,
+  "topic": "알마티 1박2일 스톱오버: 경유 시간 활용 코스와 공항 이동",
+  "slug": "almaty-stopover",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "city",
+  "keywords": [
+   "알마티 1박2일",
+   "알마티 스톱오버",
+   "알마티 경유",
+   "알마티 짧은 여행"
+  ],
+  "scene": "city_night",
+  "status": "todo"
+ },
+ {
+  "id": 169,
+  "topic": "알마티 근교 당일치기 총정리: 차른·콜사이·빅알마티 호수 비교",
+  "slug": "almaty-day-trips",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "nature",
+  "keywords": [
+   "알마티 근교 여행",
+   "알마티 당일치기",
+   "알마티 투어",
+   "차른 콜사이"
+  ],
+  "scene": "canyon",
+  "status": "todo"
+ },
+ {
+  "id": 170,
+  "topic": "중앙아시아 추석 연휴 여행: 2027년 9월 날씨·직항·나라별 추천 코스",
+  "slug": "central-asia-chuseok-trip",
+  "city": "중앙아시아",
+  "region": "prep",
+  "cat": "prep",
+  "keywords": [
+   "추석 연휴 해외여행",
+   "중앙아시아 추석 여행",
+   "우즈베키스탄 9월 여행",
+   "추석 우즈베키스탄"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 171,
+  "topic": "사마르칸트 한달살기: 지역·숙소·생활비와 비자 체류 기간",
+  "slug": "samarkand-one-month",
+  "city": "사마르칸트",
+  "region": "uz",
+  "cat": "city",
+  "keywords": [
+   "사마르칸트 한달살기",
+   "우즈베키스탄 한달살기",
+   "사마르칸트 장기 숙소",
+   "사마르칸트 생활비"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 172,
+  "topic": "우즈베키스탄 가는 법: 인천 직항·경유 노선과 입국 절차",
+  "slug": "uzbekistan-how-to-get",
+  "city": "우즈베키스탄",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "우즈베키스탄 가는 법",
+   "타슈켄트 직항",
+   "우즈베키스탄 항공권",
+   "우즈베키스탄 입국"
+  ],
+  "scene": "passport",
+  "status": "todo"
+ },
+ {
+  "id": 173,
+  "topic": "카자흐스탄 가는 법: 알마티·아스타나 직항과 입국 절차",
+  "slug": "kazakhstan-how-to-get",
+  "city": "카자흐스탄",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "카자흐스탄 가는 법",
+   "알마티 직항",
+   "카자흐스탄 항공권",
+   "카자흐스탄 입국"
+  ],
+  "scene": "passport",
+  "status": "todo"
+ },
+ {
+  "id": 174,
+  "topic": "키르기스스탄 준비물: 트레킹·유르트 숙박·고산 대비 체크리스트",
+  "slug": "kyrgyzstan-packing-list",
+  "city": "키르기스스탄",
+  "region": "kg",
+  "cat": "prep",
+  "keywords": [
+   "키르기스스탄 준비물",
+   "키르기스스탄 여행 준비",
+   "이식쿨 준비물",
+   "키르기스스탄 트레킹 준비"
+  ],
+  "scene": "suitcase",
+  "status": "todo"
+ },
+ {
+  "id": 175,
+  "topic": "우즈베키스탄 6월 날씨와 옷차림: 도시별 더위와 한낮 일정 짜기",
+  "slug": "uzbekistan-june-weather",
+  "city": "우즈베키스탄",
+  "region": "uz",
+  "cat": "prep",
+  "keywords": [
+   "우즈베키스탄 6월 날씨",
+   "우즈베키스탄 6월 옷차림",
+   "사마르칸트 6월 날씨",
+   "타슈켄트 6월 날씨"
+  ],
+  "scene": "dome_city",
+  "status": "todo"
+ },
+ {
+  "id": 176,
+  "topic": "알마티 6월 날씨와 옷차림: 초여름 기온·산 호수와 트레킹 시즌",
+  "slug": "almaty-june-weather",
+  "city": "알마티",
+  "region": "kz",
+  "cat": "prep",
+  "keywords": [
+   "알마티 6월 날씨",
+   "알마티 6월 옷차림",
+   "카자흐스탄 6월 날씨",
+   "알마티 여름 여행"
   ],
   "scene": "mountain_lake",
   "status": "todo"

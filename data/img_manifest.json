@@ -3406,5 +3406,31 @@
    "h": 816,
    "kw": "tashkent-amir-timur-museum-tips"
   }
+ ],
+ "khiva-food": [
+  {
+   "file": "khiva-food-khiva-food-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "khiva-food-facts"
+  },
+  {
+   "file": "khiva-food-khiva-food-compare.jpg",
+   "w": 1200,
+   "h": 749,
+   "kw": "khiva-food-compare"
+  },
+  {
+   "file": "khiva-food-khiva-food-winter-check.jpg",
+   "w": 1200,
+   "h": 590,
+   "kw": "khiva-food-winter-check"
+  },
+  {
+   "file": "khiva-food-khiva-food-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "khiva-food-tips"
+  }
  ]
 }
