@@ -3432,5 +3432,31 @@
    "h": 816,
    "kw": "khiva-food-tips"
   }
+ ],
+ "termez": [
+  {
+   "file": "termez-termez-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "termez-facts"
+  },
+  {
+   "file": "termez-termez-rank.jpg",
+   "w": 1200,
+   "h": 902,
+   "kw": "termez-rank"
+  },
+  {
+   "file": "termez-termez-months.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "termez-months"
+  },
+  {
+   "file": "termez-termez-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "termez-tips"
+  }
  ]
 }
