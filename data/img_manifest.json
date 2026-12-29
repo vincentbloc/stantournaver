@@ -3458,5 +3458,25 @@
    "h": 816,
    "kw": "termez-tips"
   }
+ ],
+ "otrar-sauran": [
+  {
+   "file": "otrar-sauran-otrar-sauran-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "otrar-sauran-facts"
+  },
+  {
+   "file": "otrar-sauran-otrar-sauran-steps.jpg",
+   "w": 1200,
+   "h": 1244,
+   "kw": "otrar-sauran-steps"
+  },
+  {
+   "file": "otrar-sauran-otrar-sauran-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "otrar-sauran-tips"
+  }
  ]
 }
