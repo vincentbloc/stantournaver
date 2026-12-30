@@ -3478,5 +3478,25 @@
    "h": 816,
    "kw": "otrar-sauran-tips"
   }
+ ],
+ "sary-chelek": [
+  {
+   "file": "sary-chelek-sary-chelek-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "sary-chelek-facts"
+  },
+  {
+   "file": "sary-chelek-sary-chelek-timebar.jpg",
+   "w": 1200,
+   "h": 894,
+   "kw": "sary-chelek-timebar"
+  },
+  {
+   "file": "sary-chelek-sary-chelek-tips.jpg",
+   "w": 1200,
+   "h": 860,
+   "kw": "sary-chelek-tips"
+  }
  ]
 }
