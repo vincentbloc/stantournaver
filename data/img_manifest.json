@@ -3524,5 +3524,31 @@
    "h": 905,
    "kw": "uzbekistan-how-to-get-tips"
   }
+ ],
+ "seven-lakes": [
+  {
+   "file": "seven-lakes-seven-lakes-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "seven-lakes-facts"
+  },
+  {
+   "file": "seven-lakes-seven-lakes-rank.jpg",
+   "w": 1200,
+   "h": 1034,
+   "kw": "seven-lakes-rank"
+  },
+  {
+   "file": "seven-lakes-seven-lakes-months.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "seven-lakes-months"
+  },
+  {
+   "file": "seven-lakes-seven-lakes-tips.jpg",
+   "w": 1200,
+   "h": 905,
+   "kw": "seven-lakes-tips"
+  }
  ]
 }
