@@ -3550,5 +3550,25 @@
    "h": 905,
    "kw": "seven-lakes-tips"
   }
+ ],
+ "bishkek-airport-guide": [
+  {
+   "file": "bishkek-airport-guide-bishkek-airport-guide-facts.jpg",
+   "w": 1200,
+   "h": 814,
+   "kw": "bishkek-airport-guide-facts"
+  },
+  {
+   "file": "bishkek-airport-guide-bishkek-airport-arrival-steps.jpg",
+   "w": 1200,
+   "h": 1077,
+   "kw": "bishkek-airport-arrival-steps"
+  },
+  {
+   "file": "bishkek-airport-guide-bishkek-airport-guide-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "bishkek-airport-guide-tips"
+  }
  ]
 }

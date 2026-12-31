@@ -2693,7 +2693,8 @@
    "키르기스스탄 공항"
   ],
   "scene": "taxi",
-  "status": "todo"
+  "status": "done",
+  "post": "bishkek-airport-guide"
  },
  {
   "id": 160,
