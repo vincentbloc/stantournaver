@@ -3596,5 +3596,31 @@
    "h": 816,
    "kw": "karakol-food-tips"
   }
+ ],
+ "astana-almaty-transfer": [
+  {
+   "file": "astana-almaty-transfer-astana-almaty-transfer-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "astana-almaty-transfer-facts"
+  },
+  {
+   "file": "astana-almaty-transfer-astana-almaty-transfer-compare.jpg",
+   "w": 1200,
+   "h": 664,
+   "kw": "astana-almaty-transfer-compare"
+  },
+  {
+   "file": "astana-almaty-transfer-astana-almaty-transfer-rank.jpg",
+   "w": 1200,
+   "h": 902,
+   "kw": "astana-almaty-transfer-rank"
+  },
+  {
+   "file": "astana-almaty-transfer-astana-almaty-transfer-tips.jpg",
+   "w": 1200,
+   "h": 860,
+   "kw": "astana-almaty-transfer-tips"
+  }
  ]
 }

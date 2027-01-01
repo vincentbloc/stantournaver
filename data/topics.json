@@ -2778,7 +2778,8 @@
    "카자흐스탄 기차"
   ],
   "scene": "train",
-  "status": "todo"
+  "status": "done",
+  "post": "astana-almaty-transfer"
  },
  {
   "id": 165,
