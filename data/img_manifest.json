@@ -3570,5 +3570,31 @@
    "h": 816,
    "kw": "bishkek-airport-guide-tips"
   }
+ ],
+ "karakol-food": [
+  {
+   "file": "karakol-food-karakol-food-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "karakol-food-facts"
+  },
+  {
+   "file": "karakol-food-karakol-food-timebar.jpg",
+   "w": 1200,
+   "h": 894,
+   "kw": "karakol-food-timebar"
+  },
+  {
+   "file": "karakol-food-karakol-food-checklist.jpg",
+   "w": 1200,
+   "h": 590,
+   "kw": "karakol-food-checklist"
+  },
+  {
+   "file": "karakol-food-karakol-food-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "karakol-food-tips"
+  }
  ]
 }

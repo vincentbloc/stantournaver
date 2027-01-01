@@ -2727,7 +2727,8 @@
    "키르기스스탄 음식"
   ],
   "scene": "bazaar",
-  "status": "todo"
+  "status": "done",
+  "post": "karakol-food"
  },
  {
   "id": 162,
