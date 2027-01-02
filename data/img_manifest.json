@@ -3622,5 +3622,25 @@
    "h": 860,
    "kw": "astana-almaty-transfer-tips"
   }
+ ],
+ "uzbekistan-may-weather": [
+  {
+   "file": "uzbekistan-may-weather-uzbekistan-may-weather-facts.jpg",
+   "w": 1200,
+   "h": 767,
+   "kw": "uzbekistan-may-weather-facts"
+  },
+  {
+   "file": "uzbekistan-may-weather-uzbekistan-may-weather-months.jpg",
+   "w": 1200,
+   "h": 530,
+   "kw": "uzbekistan-may-weather-months"
+  },
+  {
+   "file": "uzbekistan-may-weather-uzbekistan-may-weather-tips.jpg",
+   "w": 1200,
+   "h": 816,
+   "kw": "uzbekistan-may-weather-tips"
+  }
  ]
 }
